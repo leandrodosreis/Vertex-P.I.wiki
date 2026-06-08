@@ -188,23 +188,33 @@ este projeto possui a finalidade de
     <tbody>
         <tr>
             <td>Entrada</td>
-            <td></td>
-            <td>R$ 0,00</td>
+            <td>investimento</td>
+            <td>R$ 17.000,00</td>
         </tr>
         <tr>
             <td>Saída</td>
-            <td></td>
-            <td>R$ 0,00</td>
+            <td>licenças</td>
+            <td>R$ 9000,00</td>
         </tr>
         <tr>
             <td>Saída</td>
-            <td></td>
-            <td>R$ 0,00</td>
+            <td>custos fixos(contas)</td>
+            <td>R$ 1.900,00</td>
+        </tr>
+        <tr>
+            <td>Saída</td>
+            <td>marketing(pesquisa)</td>
+            <td>R$ 1.500,00</td>
+        </tr>
+        <tr>
+            <td>Saída</td>
+            <td>salario</td>
+            <td>R$ 10.000,00</td>
         </tr>
         <tr>
             <td><strong>Total estimado</strong></td>
             <td><strong>Valor total do projeto</strong></td>
-            <td><strong></strong></td>
+            <td><strong>11.600</strong></td>
         </tr>
     </tbody>
 </table>
