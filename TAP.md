@@ -72,7 +72,7 @@ este projeto possui a finalidade de
 - [Leandro dos Reis](https://github.com/Gisele06)
 
 ## Patrocinador:
-
+- [Joao Meyer](https://github.com/Joao-Meyer)
 
 ## Limites:
 ### De funcionalidades:
