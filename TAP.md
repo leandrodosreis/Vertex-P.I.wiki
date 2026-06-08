@@ -15,7 +15,7 @@
         <tr>
             <td>1.0</td>
             <td>03/06/2026</td>
-            <td></td>
+            <td>Gabriel Renato</td>
             <td>Criação da TAP</td>
         </tr>
         <tr>
@@ -27,13 +27,14 @@
     </tbody>
 </table>
 
-# Objetivo: 
-
+# Objetivo:
+Desenvolver uma Aplicação web de uma pizzaria para que os clientes(usuário final) possam selecionar e ver as pizzas já cadastradas
 # Objetivo SMART:
-
+criar um projeto de pizzaria usando o mysql (Banco de dados), excalidraw(baixa/media fidelidade), figma(alta fidelidade) e o vscode(html, css e js(java script)), em 3 semanas. 
+<br>
 
 # Justificativa do Projeto
-
+este projeto possui a finalidade de 
 # Descrição do Projeto e Principais Requisitos:
 
 ## Objetivos de negócio:
@@ -61,10 +62,13 @@
 - [Enzzo Fernandes](https://github.com/enzzof08)
 (função)
 
+- [Gabriel Renato](https://github.com/Grplay215)
+(função)
+
 ## Stakeholder:
 
 
-## Gerente de Projetos: 
+## Gerente de Projetos:
 - [Leandro dos Reis](https://github.com/Gisele06)
 
 ## Patrocinador:
@@ -90,24 +94,73 @@
   <tbody>
     <tr>
       <td rowspan="2">Documentação</td>
-      <td></td>
-      <td></td>
-    </tr>
-    <tr>
-      <td>Protótipos</td>
-      <td>Simulação do produto final</td>
-    </tr>
-    <tr>
-      <td rowspan="2">Código</td>
-      <td>Primeira versão</td>
+      <td>Requisitos</td>
       <td></td>
     </tr>
     <tr>
-      <td>Versão final</td>
+      <td></td>
+      <td></td>
+    </tr>
+     <tr>
+      <td rowspan="2">Modelagem</td>
+      <td>Conceitual</td>
+      <td></td>
+    </tr>
+    <tr>
+      <td>Logica</td>
+      <td></td>
+    </tr>
+    <tr>
+      <td rowspan="2">protótipo</td>
+      <td>estatico</td>
+      <td></td>
+    </tr>
+    <tr>
+      <td>navegavel</td>
+      <td></td>
+    </tr>
+    <tr>
+      <td rowspan="2">swagger</td>
+      <td>Rotas API</td>
+      <td></td>
+    </tr>
+    <tr> 
+      <td></td>
+      <td></td>
+    </tr>
+        <tr>
+      <td rowspan="2">Repositório</td>
+      <td>Front</td>
+      <td></td>
+    </tr>
+    <tr>
+      <td>Back</td>
+      <td></td>
+    </tr>
+        <tr>
+      <td rowspan="2">Banco de dados</td>
+      <td>Fisico</td>
+      <td></td>
+    </tr>
+    <tr>
+      <td></td>
+      <td></td>
+    </tr>
+        <tr>
+      <td rowspan="2">td</td>
+      <td>front</td>
+      <td></td>
+    </tr>
+    <tr>
+      <td>back</td>
+      <td></td>
+    </tr>
+    <tr>
+      <td>implementação back e front</td>
       <td></td>
     </tr>
   </tbody>
-</table>     
+</table>   
 
 ## Marcos:
 
