@@ -93,12 +93,8 @@ este projeto possui a finalidade de
   </thead>
   <tbody>
     <tr>
-      <td rowspan="2">Documentação</td>
+      <td rowspan="1">Documentação</td>
       <td>Requisitos</td>
-      <td></td>
-    </tr>
-    <tr>
-      <td></td>
       <td></td>
     </tr>
      <tr>
@@ -120,12 +116,8 @@ este projeto possui a finalidade de
       <td></td>
     </tr>
     <tr>
-      <td rowspan="2">swagger</td>
+      <td rowspan="1">swagger</td>
       <td>Rotas API</td>
-      <td></td>
-    </tr>
-    <tr> 
-      <td></td>
       <td></td>
     </tr>
         <tr>
@@ -138,16 +130,12 @@ este projeto possui a finalidade de
       <td></td>
     </tr>
         <tr>
-      <td rowspan="2">Banco de dados</td>
+      <td rowspan="1">Banco de dados</td>
       <td>Fisico</td>
       <td></td>
     </tr>
-    <tr>
-      <td></td>
-      <td></td>
-    </tr>
         <tr>
-      <td rowspan="2">td</td>
+      <td rowspan="3">td</td>
       <td>front</td>
       <td></td>
     </tr>
