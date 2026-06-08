@@ -135,7 +135,7 @@ este projeto possui a finalidade de
       <td></td>
     </tr>
         <tr>
-      <td rowspan="3">fb</td>
+      <td rowspan="3">Entrega final</td>
       <td>front</td>
       <td></td>
     </tr>
