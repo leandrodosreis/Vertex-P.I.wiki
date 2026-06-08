@@ -135,7 +135,7 @@ este projeto possui a finalidade de
       <td></td>
     </tr>
         <tr>
-      <td rowspan="3">td</td>
+      <td rowspan="3">fb</td>
       <td>front</td>
       <td></td>
     </tr>
@@ -165,7 +165,11 @@ este projeto possui a finalidade de
       <td>1 semana</td>
     </tr>
     <tr>
-      <td>Criação da estrutura HTML</td>
+      <td>Modelagem do banco</td>
+      <td>1 semana</td>
+    </tr>
+    <tr>
+      <td>Criação do figma</td>
       <td>1 semana</td>
     </tr>
   </tbody>
