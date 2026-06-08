@@ -20,8 +20,8 @@
         </tr>
         <tr>
             <td>1.1</td>
-            <td></td>
-            <td></td>
+            <td>08/06/2026</td>
+            <td>Gabriel Renato</td>
             <td></td>
         </tr>
     </tbody>
