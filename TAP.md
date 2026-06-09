@@ -30,20 +30,25 @@
 # Objetivo:
 Desenvolver uma Aplicação web de uma pizzaria para que os clientes(usuário final) possam selecionar e ver as pizzas já cadastradas
 # Objetivo SMART:
-criar um projeto de pizzaria usando o mysql (Banco de dados), excalidraw(baixa/media fidelidade), figma(alta fidelidade) e o vscode(html, css e js(java script)), em 3 semanas. 
+Criar um projeto de pizzaria usando o mysql (Banco de dados), excalidraw(baixa/media fidelidade), figma(alta fidelidade) e o vscode(html, css e js(java script)), em 3 semanas. 
 <br>
 
 # Justificativa do Projeto
-este projeto possui a finalidade de 
+Este projeto possui a finalidade de demonstrar os conhecimentos obtidos pelo grupo de alunos do curso de desenvolvimento ao decorrer do curso.
 # Descrição do Projeto e Principais Requisitos:
 
 ## Objetivos de negócio:
-
+- Apresentar as Pizzas e suas caracteristicas
+- Facilitar ao dono do negocio a interação com os clientes
+- Trazer praticidade ao dono da pizzaria para atualizar suas pizzas
 
 ---
 
 ## Objetivos de tecnologia:
-
+- Desenvolver paginas dinamicas com HTML, CSS E JS
+- Criar layout responsivo
+- Desenvolver CRUD no Back-End com Node.js
+- Criar Banco de Dados com MySql
 ---
 
 ## Escopo:
@@ -51,35 +56,41 @@ este projeto possui a finalidade de
 
 ## Equipe do Projeto:
 - [Leandro dos Reis](https://github.com/leandrodosreis)
-(função)
+(DEV Full-Stack Junior)
 
 - [Gisele Rodrigues](https://github.com/Gisele06)
-(função)
+(DEV Full-Stack Junior)
 
 - [Evellyn Santiago](https://github.com/evlynwn)
-(função)
+(DEV Full-Stack Junior)
 
 - [Enzzo Fernandes](https://github.com/enzzof08)
-(função)
+(DEV Full-Stack Junior)
 
 - [Gabriel Renato](https://github.com/Grplay215)
-(função)
+(DEV Full-Stack Junior)
 
 ## Stakeholder:
 
+[Marcel](https://github.com/marcelnt) 
+
+[Fernando Leonid](https://github.com/fernandoleonid) 
 
 ## Gerente de Projetos:
-- [Leandro dos Reis](https://github.com/Gisele06)
+
+[Yuri Komuta](https://github.com/yurikomuta)
 
 ## Patrocinador:
 - [Joao Meyer](https://github.com/Joao-Meyer)
 
 ## Limites:
 ### De funcionalidades:
+- Não inserir Gatway de pagamento
 
 ---
 ### Técnicos:
-
+- Desenvolver Back End em Node.js
+- Desenvolver Front End em Vanila
 
 ## Entregáveis:
 
