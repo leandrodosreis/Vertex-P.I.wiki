@@ -2,53 +2,34 @@
 
 <h1>Controle de Versões</h1>
 
-<table border="1" cellspacing="0" cellpadding="6">
-    <thead>
-        <tr>
-            <th>Versão</th>
-            <th>Data</th>
-            <th>Autor</th>
-            <th>Nota da Revisão</th>
-        </tr>
-    </thead>
-    <tbody>
-        <tr>
-            <td>1.0</td>
-            <td>03/06/2026</td>
-            <td>Gabriel Renato</td>
-            <td>Criação da TAP</td>
-        </tr>
-        <tr>
-            <td>1.1</td>
-            <td>08/06/2026</td>
-            <td>Gabriel Renato</td>
-            <td>Continuação da TAP</td>
-        </tr>
-    </tbody>
-</table>
+| VERSÃO | DATA | AUTOR | NOTA DA REVISÃO |
+|--------|------|-------|-----------------|
+| 1.0    | 03/06/2026 | Gabriel Renato   | Criação da TAP     |
+| 1.1    | 08/06/2026 | Gabriel Renato   | Continuação da TAP |
+| 1.2    | 09/06/2026 | Leandro dos Reis | Finalização da TAP |
 
 # Objetivo:
-Desenvolver uma Aplicação web de uma pizzaria para que os clientes(usuário final) possam selecionar e ver as pizzas já cadastradas
+Desenvolver uma aplicação web para uma pizzaria, permitindo que clientes visualizem o cardápio de pizzas disponíveis e que o proprietário gerencie os produtos cadastrados.
+
 # Objetivo SMART:
-Criar um projeto de pizzaria usando o mysql (Banco de dados), excalidraw(baixa/media fidelidade), figma(alta fidelidade) e o vscode(html, css e js(java script)), em 3 semanas. 
+Desenvolver uma aplicação web para pizzaria utilizando MySQL como banco de dados, Excalidraw para prototipação de baixa e média fidelidade, Figma para alta fidelidade e VS Code para desenvolvimento Front-End (HTML, CSS e JavaScript), com entrega prevista em 3 sprints ao longo de 3 semanas.
 <br>
 
 # Justificativa do Projeto
-Este projeto possui a finalidade de demonstrar os conhecimentos obtidos pelo grupo de alunos do curso de desenvolvimento ao decorrer do curso.
+Este projeto tem como finalidade demonstrar os conhecimentos adquiridos pelo grupo de alunos do curso de Desenvolvimento de Sistemas ao longo da formação, resultando em uma aplicação funcional e documentada.
+
 # Descrição do Projeto e Principais Requisitos:
 
 ## Objetivos de negócio:
-- Apresentar as Pizzas e suas caracteristicas
-- Facilitar ao dono do negocio a interação com os clientes
-- Trazer praticidade ao dono da pizzaria para atualizar suas pizzas
-
+- Apresentar as pizzas disponíveis e suas características
+- Facilitar a interação entre o proprietário e os clientes
+- Oferecer praticidade ao dono da pizzaria para gerenciar o cardápio
 ---
 
 ## Objetivos de tecnologia:
-- Desenvolver paginas dinamicas com HTML, CSS E JS
-- Criar layout responsivo
-- Desenvolver CRUD no Back-End com Node.js
-- Criar Banco de Dados com MySql
+- Desenvolver páginas dinâmicas com HTML, CSS e JavaScript com layout responsivo para diferentes dispositivos
+- Desenvolver CRUD no Back-End utilizando Node.js
+- Criar e gerenciar Banco de Dados com MySQL
 ---
 
 ## Escopo:
@@ -72,13 +53,13 @@ Este projeto possui a finalidade de demonstrar os conhecimentos obtidos pelo gru
 
 ## Stakeholder:
 
-[Marcel](https://github.com/marcelnt) 
+- [Marcel](https://github.com/marcelnt) 
 
-[Fernando Leonid](https://github.com/fernandoleonid) 
+- [Fernando Leonid](https://github.com/fernandoleonid) 
 
 ## Gerente de Projetos:
 
-[Yuri Komuta](https://github.com/yurikomuta)
+- [Yuri Komuta](https://github.com/yurikomuta)
 
 ## Patrocinador:
 - [Joao Meyer](https://github.com/Joao-Meyer)
@@ -94,138 +75,31 @@ Este projeto possui a finalidade de demonstrar os conhecimentos obtidos pelo gru
 
 ## Entregáveis:
 
-<table border="1" cellspacing="0" cellpadding="10">
-  <thead>
-    <tr style="background-color: #b30000; color: white;">
-      <th>Item</th>
-      <th>Componentes</th>
-      <th>Descrição</th>
-    </tr>
-  </thead>
-  <tbody>
-    <tr>
-      <td rowspan="1">Documentação</td>
-      <td>Requisitos</td>
-      <td></td>
-    </tr>
-     <tr>
-      <td rowspan="2">Modelagem</td>
-      <td>Conceitual</td>
-      <td></td>
-    </tr>
-    <tr>
-      <td>Logica</td>
-      <td></td>
-    </tr>
-    <tr>
-      <td rowspan="2">protótipo</td>
-      <td>estatico</td>
-      <td></td>
-    </tr>
-    <tr>
-      <td>navegavel</td>
-      <td></td>
-    </tr>
-    <tr>
-      <td rowspan="1">swagger</td>
-      <td>Rotas API</td>
-      <td></td>
-    </tr>
-        <tr>
-      <td rowspan="2">Repositório</td>
-      <td>Front</td>
-      <td></td>
-    </tr>
-    <tr>
-      <td>Back</td>
-      <td></td>
-    </tr>
-        <tr>
-      <td rowspan="1">Banco de dados</td>
-      <td>Fisico</td>
-      <td></td>
-    </tr>
-        <tr>
-      <td rowspan="3">Entrega final</td>
-      <td>front</td>
-      <td></td>
-    </tr>
-    <tr>
-      <td>back</td>
-      <td></td>
-    </tr>
-    <tr>
-      <td>implementação back e front</td>
-      <td></td>
-    </tr>
-  </tbody>
-</table>   
+| ITEM | COMPONENTES |
+|------|-------------|
+| Documentação | Criação da TAP / Requisitos / Swagger |
+| Modelagem | Conceitual / Lógica |
+| Protótipo | Estático / Navegável |
+| Repositório | Front / Back / Banco de Dados |
+| Entrega Final | Aplicação Funcionando |
 
 ## Marcos:
 
-<table border="1" cellspacing="0" cellpadding="10">
-  <thead>
-    <tr style="background-color: #b30000; color: white;">
-      <th>Marcos</th>
-      <th>Previsão</th>
-    </tr>
-  </thead>
-  <tbody>
-    <tr>
-      <td>Validação dos requisitos</td>
-      <td>1 semana</td>
-    </tr>
-    <tr>
-      <td>Modelagem do banco</td>
-      <td>1 semana</td>
-    </tr>
-    <tr>
-      <td>Criação do figma</td>
-      <td>1 semana</td>
-    </tr>
-  </tbody>
-</table>
+| MARCOS | PREVISÃO |
+|--------|----------|
+| Sprint 1 | 09/06/2026 |
+| Sprint 2 | 11/06/2026 |
+| Sprint 3 | 19/06/2026 |
+
 
 <h1>Fluxo de Caixa do Projeto</h1>
 
-<table border="1" cellspacing="0" cellpadding="6">
-    <thead>
-        <tr>
-            <th>Entrada/Saída</th>
-            <th>Descrição</th>
-            <th>Valor</th>
-        </tr>
-    </thead>
-    <tbody>
-        <tr>
-            <td>Entrada</td>
-            <td>investimento</td>
-            <td>R$ 17.000,00</td>
-        </tr>
-        <tr>
-            <td>Saída</td>
-            <td>licenças</td>
-            <td>R$ 9000,00</td>
-        </tr>
-        <tr>
-            <td>Saída</td>
-            <td>custos fixos(contas)</td>
-            <td>R$ 1.900,00</td>
-        </tr>
-        <tr>
-            <td>Saída</td>
-            <td>marketing(pesquisa)</td>
-            <td>R$ 1.500,00</td>
-        </tr>
-        <tr>
-            <td>Saída</td>
-            <td>salario</td>
-            <td>R$ 10.000,00</td>
-        </tr>
-        <tr>
-            <td><strong>Total estimado</strong></td>
-            <td><strong>Valor total do projeto</strong></td>
-            <td><strong>11.600</strong></td>
-        </tr>
-    </tbody>
-</table>
+
+| ENTRADA/SAÍDA  | DESCRIÇÃO              | VALOR          |
+|----------------|------------------------|----------------|
+| Entrada        | Investimento           | R$ 10.500,00   |
+| Saída          | Licenças de software   | R$ 500,00      |
+| Saída          | Custos fixos (contas)  | R$ 300,00      |
+| Saída          | Marketing (pesquisa)   | R$ 200,00      |
+| Saída          | Salários (5 devs × 60h × R$25) | R$ 7.500,00 |
+| **Saldo Final**| **Reserva do projeto** | **R$ 2.000,00** |
